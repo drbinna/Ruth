@@ -1,0 +1,15 @@
+[project]
+name = "ruthd"
+version = "0.1.0"
+description = "RuthOS agent-kernel daemon — context, broker, registry, router, perception, persona"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+prod = ["keyring>=24"]          # OS keychain vault backend
+vla = ["openai>=1.0"]          # local/Fireworks VLA endpoint client
+finetune = ["fireworks-ai", "hud-python"]
+dev = ["pytest>=7"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

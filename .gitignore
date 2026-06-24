@@ -1,0 +1,27 @@
+# secrets — never commit
+.env
+.env.*
+secrets.*
+*.pem
+*.key
+ruth_vault.json
+/tmp/ruth_vault.json
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# os / editor
+.DS_Store
+.idea/
+.vscode/
+
+# vercel
+.vercel
+node_modules/
